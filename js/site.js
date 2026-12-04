@@ -1,7 +1,7 @@
 /* Renders the site from the JSON files in content/.
    To change text, edit those files (or use the Pages CMS editor); this script needs no changes. */
 
-const FILES = ["profile", "interests", "now", "projects", "experience", "education", "skills", "certifications", "awards"];
+const FILES = ["profile", "interests", "direction", "now", "projects", "experience", "education", "skills", "certifications", "awards"];
 
 /* ---------- helpers ---------- */
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -73,6 +73,7 @@ function projectHtml(pr, idx) {
   const actions = [
     `<button class="details-btn" type="button" aria-expanded="false" aria-controls="${id}">Read more</button>`,
     has(pr.code_url) && `<a href="${esc(pr.code_url)}">Code</a>`,
+    has(pr.document) && `<a href="${esc(pr.document)}">PDF</a>`,
     has(pr.report_url) && `<a href="${esc(pr.report_url)}">Report</a>`,
   ].filter(Boolean).join("");
   return `
@@ -121,7 +122,8 @@ function renderHome(c) {
     fill("#status", has(p.status) ? esc(p.status) : "");
   }
   if (c.interests) {
-    fill("#interests", c.interests.map((i) => `<div class="interest"><h3>${esc(i.title)}</h3>${paras(i.text)}</div>`).join(""));
+    fill("#interests", c.interests.map((i) => `<div class="interest"><h3>${esc(i.title)}</h3>${paras(i.text)}</div>`).join("")
+      + (c.direction && has(c.direction.text) ? `<p class="direction">${esc(c.direction.text)}</p>` : ""));
   }
   if (c.projects) {
     const featured = c.projects.filter((pr) => pr.featured);
@@ -149,7 +151,7 @@ function renderProjects(c) {
 
 function renderCV(c) {
   const p = c.profile;
-  if (p) fill("#cvLead", `${esc(p.role)}. ${esc(p.location)}. <a href="mailto:${esc(p.email)}">${esc(p.email)}</a>`);
+  if (p) fill("#cvLead", `${esc(p.role)}. ${esc(p.location)}. <a href="mailto:${esc(p.email)}">${esc(p.email)}</a>${has((p.links || {}).cv_pdf) ? ` · <a href="${esc(p.links.cv_pdf)}">Download PDF</a>` : ""}`);
   if (c.education) fill("#education", c.education.map((e) => `
     <div class="entry"><div class="entry-head"><h3>${esc(e.degree)}</h3><span class="when">${esc(e.period)}</span></div>
     <p class="where">${esc(e.school)}</p>${paras(e.detail)}</div>`).join(""));
@@ -164,7 +166,7 @@ function renderCV(c) {
   if (p && has(p.languages)) fill("#languages", `<p>${esc(p.languages)}</p>`);
   if (c.certifications) fill("#certifications", c.certifications.map((x) => `
     <div class="entry"><div class="entry-head"><h3>${esc(x.name)}</h3><span class="when">${esc(x.date)}</span></div>
-    <p class="where">${esc(x.organization)}</p></div>`).join(""));
+    <p class="where">${esc(x.organization)}${has(x.file) ? ` · <a href="${esc(x.file)}">View certificate</a>` : ""}</p></div>`).join(""));
   if (c.awards) fill("#awards", `<ul class="plain-list">${c.awards.map((a) => `<li>${esc(a.text)}</li>`).join("")}</ul>`);
   $("#printBtn")?.addEventListener("click", () => window.print());
 }

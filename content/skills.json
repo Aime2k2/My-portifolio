@@ -1,43 +1,60 @@
 [
   {
-    "group": "Mathematics",
+    "group": "Mathematics and statistics",
     "items": [
       "Probability and stochastic processes",
       "Stochastic calculus",
-      "Numerical analysis",
+      "Monte Carlo methods",
+      "Numerical analysis and linear algebra",
       "Optimisation",
-      "Measure theory",
-      "ODEs and PDEs"
+      "Time series",
+      "Survival analysis",
+      "Design of experiments"
     ]
   },
   {
     "group": "Machine learning",
     "items": [
       "PyTorch",
+      "Deep learning",
       "Transformers",
       "GANs and VAEs",
-      "Normalizing flows and diffusion (coursework)",
+      "Diffusion models",
+      "Normalizing flows (coursework)",
       "Statistical learning",
-      "Computer vision (YOLOv8)"
+      "Model validation"
     ]
   },
   {
-    "group": "Computation",
+    "group": "Computer vision",
+    "items": [
+      "CNNs",
+      "Transfer learning",
+      "YOLOv8",
+      "MTCNN and FaceNet",
+      "Stable Diffusion",
+      "OpenCV"
+    ]
+  },
+  {
+    "group": "Programming",
     "items": [
       "Python (NumPy, SciPy, pandas)",
       "R",
-      "Monte Carlo simulation",
-      "Parallel computing",
-      "Git and testing"
+      "SQL",
+      "MATLAB",
+      "Julia",
+      "JavaScript, HTML and CSS"
     ]
   },
   {
-    "group": "Data",
+    "group": "Tools and deployment",
     "items": [
-      "SQL",
-      "Data-quality monitoring",
-      "Airflow",
+      "Git and testing",
+      "Streamlit",
+      "Flask",
       "Docker",
+      "Airflow",
       "Power BI"
     ]
   }

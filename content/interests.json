@@ -1,14 +1,18 @@
 [
   {
-    "title": "Generative Ai modelling",
-    "text": "Learning a probability distribution from data well enough to sample from it: autoregressive models and transformers, VAEs and GANs, normalizing flows, diffusion and flow matching. The parts I find most interesting are the ones that are still hard. How do you check that samples are faithful and not just plausible? How do you build known structure into a model? And what do these models offer when data is scarce or expensive to produce?"
+    "title": "Machine learning",
+    "text": "Statistical learning and deep learning, with most of my attention on what makes a model trustworthy: how it generalises beyond its training data, how it is validated, and what simpler baselines it has to beat before anyone should use it."
+  },
+  {
+    "title": "Generative AI",
+    "text": "Models that learn a probability distribution well enough to sample from it: autoregressive transformers, VAEs and GANs, normalizing flows, diffusion and flow matching. The open questions I find most interesting are how to tell whether samples are faithful rather than merely plausible, how to build known structure into a model, and what these models offer when real data is scarce or expensive."
   },
   {
     "title": "Stochastic modelling",
-    "text": "Describing systems whose behaviour is random at heart, with Markov processes, stochastic differential equations, interacting particle systems and kinetic models. They give a way to talk about dynamics and noise together, which is often more honest than a deterministic fit. They are also the mathematics underneath diffusion models, which is where this interest meets the first one."
+    "text": "Describing systems that are random at heart, with Markov processes, stochastic differential equations, interacting particle systems and kinetic models. It is a way of modelling dynamics and noise together, and it is also the mathematics underneath diffusion models, which is where this interest meets generative AI."
   },
   {
     "title": "Probabilistic computational methods",
-    "text": "Monte Carlo and Markov chain Monte Carlo, importance sampling, simulation-based inference and uncertainty quantification. These are the tools that turn a probabilistic model into numbers, and they decide whether the error bars at the end actually mean something. I like problems where the sampler has to be checked as carefully as the model."
+    "text": "Monte Carlo and Markov chain Monte Carlo, importance sampling, simulation-based inference and uncertainty quantification. These methods turn a probabilistic model into numbers, and they decide whether the error bars at the end mean anything. I like problems where the sampler has to be checked as carefully as the model."
   }
 ]

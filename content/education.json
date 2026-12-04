@@ -1,20 +1,26 @@
 [
   {
-    "degree": "Erasmus Mundus Joint Master's in Mathematical Modelling (InterMaths / MathMods)",
-    "school": "Université Côte d'Azur, France · University of L'Aquila, Italy",
-    "period": "2025 – 2027 (in progress)",
-    "detail": "Year 2 in Nice, Statistical Learning and Stochastic Modelling: generative AI, stochastic calculus, probabilistic computational methods, geometric statistics, statistical learning on graphs. Year 1 in L'Aquila: mathematical control theory (29/30), numerical methods for linear algebra (29/30), parallel computing laboratory, computational fluid dynamics, kinetic theory and stochastic simulation."
+    "degree": "M2, Statistical Learning and Stochastic Modelling",
+    "school": "Université Côte d'Azur, Nice · Erasmus Mundus Joint Master in Mathematical Modelling",
+    "period": "Sep 2026 – present",
+    "detail": "Introduction to Generative AI, Stochastic Calculus and Applications, Probabilistic Computational Methods, Geometric Statistics, Fundamentals of Machine Learning, Statistical Learning on Graphs, Advanced Stochastics."
+  },
+  {
+    "degree": "M1, Mathematical Modelling",
+    "school": "University of L'Aquila, Italy · Erasmus Mundus Joint Master in Mathematical Modelling",
+    "period": "Sep 2025 – Jul 2026",
+    "detail": "Numerical methods for linear algebra (29/30), mathematical control theory (29/30), parallel computing laboratory (26/30), computational fluid dynamics, kinetic theory and stochastic simulation, applied PDEs."
   },
   {
     "degree": "MSc in Mathematical Sciences, Data Science",
     "school": "African Institute for Mathematical Sciences (AIMS), Rwanda",
-    "period": "2024 – 2025",
-    "detail": "Very Good Pass overall, with distinctions in Numerical Analysis, Data-Driven Optimisation and Actuarial Mathematics. Coursework in statistical machine learning, neural networks, stochastic processes and topological data analysis. Thesis: Generative AI for Modeling and Analysis of Nonlinear Dynamical Systems (supervisor: Prof. Abebe Geletu)."
+    "period": "Sep 2024 – Jun 2025",
+    "detail": "Very Good Pass overall, with distinctions in Numerical Analysis, Data-Driven Optimisation and Actuarial Mathematics. Statistical machine learning, neural networks, stochastic processes, topological data analysis. Thesis: Generative AI for Modeling and Analysis of Nonlinear Dynamical Systems, supervised by Prof. Abebe Geletu."
   },
   {
     "degree": "BSc in Mathematics and Statistics",
     "school": "University of Rwanda, College of Science and Technology",
-    "period": "2021 – 2024",
-    "detail": "Second Class Honours, Upper Division (81.97%). Highest marks in ordinary differential equations (95), measure theory and integration (94), inferential statistics (93) and probability (89.8)."
+    "period": "Jan 2021 – Jun 2024",
+    "detail": "Second Class Honours, Upper Division (81.97%). Highest marks in ordinary differential equations (95), measure theory and integration (94), inferential statistics (93) and probability (89.8); also time series, survival analysis and design of experiments."
   }
 ]

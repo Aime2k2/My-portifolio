@@ -116,6 +116,8 @@ a:hover { text-decoration-thickness: 2px; }
 .interest h3 { font-size: 1.35rem; font-weight: 500; margin: 0 0 0.35rem; }
 .interest p { margin: 0; }
 
+.direction { margin: 2.25rem 0 0; padding-top: 1.5rem; border-top: 1px solid var(--rule); font-style: italic; }
+
 /* project rows */
 .project { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 1.75rem; padding: 1.75rem 0; border-top: 1px solid var(--rule); }
 .project:first-child { border-top: 0; padding-top: 0; }
@@ -155,6 +157,7 @@ a:hover { text-decoration-thickness: 2px; }
 .entry h3 { font-size: 1.2rem; font-weight: 500; margin: 0; line-height: 1.35; }
 .entry .when { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .entry .where { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); margin: 0.1rem 0 0.45rem; }
+.entry .where a { color: var(--accent); }
 .entry p { margin: 0; }
 .entry ul { margin: 0.3rem 0 0; padding-left: 1.1rem; }
 .entry li { margin: 0.2rem 0; }

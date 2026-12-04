@@ -6,6 +6,7 @@ All the text on the site lives in the `content/` folder, one file per section:
 | --- | --- |
 | `content/profile.json` | Name, one-line role, introduction, status line, photo, bio, languages, links |
 | `content/interests.json` | Research interests on the home page |
+| `content/direction.json` | The paragraph under the research interests |
 | `content/now.json` | The "Currently" list on the home page |
 | `content/projects.json` | Projects page; projects marked *featured* also appear on the home page and CV |
 | `content/experience.json` | Experience on the CV page |
@@ -31,9 +32,15 @@ Images: upload them through the *Image* fields; they are stored in `assets/image
 2. Change the text between the quotes. Keep the quotes, commas and brackets as they are.
 3. Click **Commit changes**.
 
-## Adding a PDF CV
+## Uploading files (CV, thesis, certificates)
 
-Upload the PDF to `assets/cv/` (on GitHub: *Add file → Upload files*), then put its path, for example `assets/cv/Jean_Aime_Iraguha_CV.pdf`, in the *CV (PDF) link* field of the profile. A "CV (PDF)" link then appears on the home page. The CV page also has a "Print or save as PDF" button.
+All three work the same way in Pages CMS: click the file field, upload, save.
+
+- **CV:** *Profile and bio → CV (PDF)*. Upload into the `cv` folder. A "CV (PDF)" link appears on the home page and a "Download PDF" link on the CV page.
+- **Thesis or a project report:** *Projects → open the project → PDF (thesis, report or poster)*. Upload into the `docs` folder. A "PDF" link appears next to "Code".
+- **Certificates:** *Certifications → open one → Certificate file*. Upload into the `certificates` folder. A "View certificate" link appears on the CV page.
+
+Remove sensitive details (date of birth, ID numbers, phone number) from documents before uploading: everything in this repository is public.
 
 ## Writing tips
 

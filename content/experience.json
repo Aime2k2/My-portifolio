@@ -2,37 +2,38 @@
   {
     "role": "Data Science Fellow",
     "organization": "Cenfri",
-    "place": "Rwanda",
+    "place": "Kigali, Rwanda",
     "period": "Feb 2025 – Oct 2025",
     "points": [
-      "Wrote SQL queries and analytical frameworks for project analysis and reporting.",
-      "Built dashboards that track data quality along six dimensions: accuracy, completeness, consistency, timeliness, uniqueness and validity.",
-      "Contributed to visualisation, modelling and technical reports."
+      "Wrote SQL queries and analytical frameworks for project analysis, data exploration and reporting.",
+      "Built Python data-quality dashboards tracking six dimensions: accuracy, completeness, consistency, timeliness, uniqueness and validity.",
+      "Contributed to modelling, visualisation and technical reports for decision-support work."
     ]
   },
   {
-    "role": "Monitoring & Evaluation",
+    "role": "Monitoring & Evaluation Data Analyst",
     "organization": "One Acre Fund",
-    "place": "Rwanda",
+    "place": "Kigali, Rwanda",
     "period": "Jan 2025 – Jun 2025",
     "points": [
-      "Cleaned and structured agricultural survey data, and automated the parts of preparation that were repeated every season.",
-      "Built dashboard components for seasonal indicators and trends used by programme teams."
+      "Cleaned and structured monitoring datasets for agricultural programmes.",
+      "Automated recurring data-cleaning steps and dashboard components, which shortened survey reporting.",
+      "Supported dashboards for trend monitoring and indicator tracking."
     ]
   },
   {
     "role": "Customer Accounts Officer, Finance",
     "organization": "Sanlam Vie Plc",
-    "place": "Rwanda",
+    "place": "Kigali, Rwanda",
     "period": "Jun 2024 – Sep 2024",
     "points": [
-      "Reconciled customer accounts and handled disbursements, where small errors have real consequences for clients."
+      "Reconciled customer accounts and managed disbursements, with documentation that had to be exact."
     ]
   },
   {
     "role": "Academic Intern",
     "organization": "Rwanda ICT Chamber",
-    "place": "Rwanda",
+    "place": "Kigali, Rwanda",
     "period": "Apr 2023 – Jul 2023",
     "points": [
       "Analysed and visualised data for reports on Rwanda's technology sector."

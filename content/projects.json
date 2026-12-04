@@ -16,7 +16,8 @@
       "Statistical physics"
     ],
     "code_url": "https://github.com/Aime2k2/Montecarlo_simulation",
-    "report_url": ""
+    "report_url": "",
+    "document": ""
   },
   {
     "title": "A small GPT, written from scratch",
@@ -24,7 +25,7 @@
     "context": "Course project, Université Côte d'Azur",
     "year": "2026",
     "featured": true,
-    "image": "assets/images/project-gpt.svg",
+    "image": "assets/images/thumbs/attention.svg",
     "summary": "Every component of a modern decoder-only language model, implemented in PyTorch through Samuel Vaiter's test-driven easygpt course.",
     "details": "Character tokenizer and a bigram baseline, causal multi-head attention, rotary position embeddings, pre-norm blocks with RMSNorm and SwiGLU, AdamW with a learning-rate schedule, the training loop, nucleus sampling and a byte-level BPE tokenizer. The course provides the skeleton and the tests; the implementations are mine.",
     "results": "Counting pair frequencies incrementally made BPE training about 14 times faster than recounting from scratch (1.97 s against 27.18 s on a million characters). Parameter counts were derived by hand and checked against the model.",
@@ -36,7 +37,8 @@
       "pytest"
     ],
     "code_url": "https://github.com/Aime2k2/easygpt",
-    "report_url": ""
+    "report_url": "",
+    "document": ""
   },
   {
     "title": "Generative models for a nonlinear time series",
@@ -44,10 +46,10 @@
     "context": "MSc thesis, AIMS Rwanda",
     "year": "2025",
     "featured": true,
-    "image": "assets/images/project-ai.svg",
+    "image": "assets/images/thumbs/timeseries.svg",
     "summary": "GANs and VAEs against ARIMA and LSTM on thirteen years of daily Bitcoin prices.",
     "details": "A GAN with a GRU generator and a 1D-CNN discriminator, tuned with Bayesian optimisation, and an LSTM-based VAE, both trained on 30-day normalised windows and compared with ARIMA(5,1,0) and an LSTM on 2012–2025 data. Supervised by Prof. Abebe Geletu.",
-    "results": "ARIMA gave the best forecasts (MAPE 2.59%, against 4.31% for the LSTM, 9.79% for the GAN and 15.71% for the VAE). Point-error metrics turned out to be the wrong yardstick for the generative models: they say nothing about whether the generated sequences have the right distribution or dynamics.",
+    "results": "ARIMA gave the best forecasts (MAPE 2.59%, against 4.31% for the LSTM, 9.79% for the GAN and 15.71% for the VAE). The comparison also showed that point-error metrics are the wrong yardstick for generative models: they say nothing about whether generated sequences have the right distribution or dynamics. That gap is what I want to work on next.",
     "tags": [
       "Python",
       "GAN",
@@ -56,15 +58,150 @@
       "ARIMA"
     ],
     "code_url": "",
-    "report_url": ""
+    "report_url": "",
+    "document": ""
+  },
+  {
+    "title": "Medical image generation with GANs",
+    "category": "Generative models",
+    "context": "WorldQuant University, Computer Vision Lab",
+    "year": "2026",
+    "featured": true,
+    "image": "assets/images/thumbs/gan.svg",
+    "summary": "Building a generative adversarial network and using pretrained medical GANs to synthesise X-ray, MRI and mammography images.",
+    "details": "Built and trained a GAN in PyTorch, then generated medical images with pretrained models from the medigan library, and wrapped the generator in a Streamlit app so users can produce images interactively. Code tracked with Git and GitHub.",
+    "results": "Synthetic medical data matters because real patient images are scarce and hard to share. The question I took away is the same one as in my thesis: how do you check that synthetic samples are faithful enough to train on?",
+    "tags": [
+      "PyTorch",
+      "GANs",
+      "medigan",
+      "Streamlit"
+    ],
+    "code_url": "https://github.com/Aime2k2/Gan_streamlit-app",
+    "report_url": "",
+    "document": ""
+  },
+  {
+    "title": "Text-to-image generation with Stable Diffusion",
+    "category": "Generative models",
+    "context": "WorldQuant University, Computer Vision Lab",
+    "year": "2026",
+    "featured": false,
+    "image": "assets/images/thumbs/diffusion.svg",
+    "summary": "A Stable Diffusion meme generator, deployed as a Streamlit app.",
+    "details": "Used a pretrained Stable Diffusion model through Hugging Face Diffusers to generate images from text prompts, and built and deployed a Streamlit interface around it for a social-media marketing use case.",
+    "results": "",
+    "tags": [
+      "Diffusers",
+      "Stable Diffusion",
+      "Streamlit"
+    ],
+    "code_url": "",
+    "report_url": "",
+    "document": ""
+  },
+  {
+    "title": "Road-user detection in Istanbul traffic video",
+    "category": "Computer vision",
+    "context": "Applied project",
+    "year": "",
+    "featured": false,
+    "image": "assets/images/thumbs/road.svg",
+    "summary": "Istanbul traffic footage turned into labelled training data for a fine-tuned YOLOv8 detector.",
+    "details": "Extracted frames from traffic video, converted the annotations to YOLO format with normalised bounding boxes, split training and validation sets, and fine-tuned YOLOv8 to detect cars, buses, motorcycles, bicycles and pedestrians.",
+    "results": "A complete pipeline from raw video to a working detector.",
+    "tags": [
+      "PyTorch",
+      "YOLOv8",
+      "OpenCV"
+    ],
+    "code_url": "",
+    "report_url": "",
+    "document": ""
+  },
+  {
+    "title": "Real-time traffic detection in Dhaka",
+    "category": "Computer vision",
+    "context": "WorldQuant University, Computer Vision Lab",
+    "year": "2026",
+    "featured": false,
+    "image": "assets/images/thumbs/street.svg",
+    "summary": "Detecting and labelling cars, people and other road users frame by frame in traffic video from Dhaka.",
+    "details": "Ran a pretrained YOLO detector on every frame of the video feed, then extended the model by training it to recognise custom object classes specific to the Dhaka traffic data.",
+    "results": "",
+    "tags": [
+      "YOLO",
+      "PyTorch",
+      "Object detection"
+    ],
+    "code_url": "",
+    "report_url": "",
+    "document": ""
+  },
+  {
+    "title": "Crop disease classification in Uganda",
+    "category": "Computer vision",
+    "context": "WorldQuant University, Computer Vision Lab",
+    "year": "2026",
+    "featured": false,
+    "image": "assets/images/thumbs/leaf.svg",
+    "summary": "A convolutional network that sorts crop photographs into five disease categories.",
+    "details": "Built and trained a CNN on crop-disease images from Uganda, then improved it with transfer learning from pretrained models and with training callbacks such as early stopping and checkpointing.",
+    "results": "",
+    "tags": [
+      "PyTorch",
+      "CNNs",
+      "Transfer learning"
+    ],
+    "code_url": "",
+    "report_url": "",
+    "document": ""
+  },
+  {
+    "title": "Wildlife classification from camera traps",
+    "category": "Computer vision",
+    "context": "WorldQuant University, Computer Vision Lab",
+    "year": "2026",
+    "featured": false,
+    "image": "assets/images/thumbs/cameratrap.svg",
+    "summary": "Classifying camera-trap images from a reserve in Côte d'Ivoire by species, or as empty.",
+    "details": "Worked from a data-science competition that helps conservation scientists track animals: built neural networks in PyTorch that take an image as input and assign it to one of several animal classes.",
+    "results": "",
+    "tags": [
+      "PyTorch",
+      "Neural networks",
+      "Image classification"
+    ],
+    "code_url": "",
+    "report_url": "",
+    "document": ""
+  },
+  {
+    "title": "Face detection and recognition web app",
+    "category": "Computer vision",
+    "context": "WorldQuant University, Computer Vision Lab",
+    "year": "2026",
+    "featured": false,
+    "image": "assets/images/thumbs/face.svg",
+    "summary": "Recognising known faces in new images, served through a small Flask application.",
+    "details": "Detected faces with a pretrained MTCNN, computed face embeddings with Inception-ResNet V1 (facenet-pytorch) to build a library of known identities from an interview video, and deployed the pipeline as a Flask app where users upload an image.",
+    "results": "",
+    "tags": [
+      "MTCNN",
+      "FaceNet",
+      "Flask"
+    ],
+    "code_url": "",
+    "report_url": "",
+    "document": ""
   },
   {
     "title": "Simplicial complexes and topological invariants",
-    "category": "Data analysis",
+    "category": "Mathematics",
     "context": "Coursework, AIMS Rwanda",
     "year": "2025",
     "featured": false,
-    "image": "assets/images/project-topology.svg",
+    "image": "assets/images/thumbs/simplicial.svg",
     "summary": "Triangulating shapes with GUDHI and testing which topological invariants tell them apart.",
     "details": "Simplicial complexes built with GUDHI simplex trees; connected components and Euler characteristics computed for letter-shaped spaces; homotopy-equivalent shapes compared; a first look at persistent homology.",
     "results": "A working grounding in topological data analysis, which studies the shape of data rather than its coordinates.",
@@ -74,25 +211,8 @@
       "Topology"
     ],
     "code_url": "https://github.com/Aime2k2/Projects",
-    "report_url": ""
-  },
-  {
-    "title": "Road-user detection in traffic video",
-    "category": "Computer vision",
-    "context": "Applied project",
-    "year": "",
-    "featured": false,
-    "image": "assets/images/project-traffic.svg",
-    "summary": "Istanbul traffic footage turned into labelled training data for a fine-tuned YOLOv8 detector.",
-    "details": "Frame extraction, conversion of annotations to YOLO format with normalised bounding boxes, train/validation split and fine-tuning, for cars, buses, motorcycles, bicycles and pedestrians. Related work in WorldQuant University's Computer Vision Lab covered transfer learning, face recognition, GAN image generation and Stable Diffusion.",
-    "results": "A complete pipeline from raw video to a working detector.",
-    "tags": [
-      "PyTorch",
-      "YOLOv8",
-      "OpenCV"
-    ],
-    "code_url": "",
-    "report_url": ""
+    "report_url": "",
+    "document": ""
   },
   {
     "title": "Data pipeline with quality checks",
@@ -100,7 +220,7 @@
     "context": "Personal project",
     "year": "2026",
     "featured": false,
-    "image": "assets/images/project-engineering.svg",
+    "image": "assets/images/thumbs/pipeline.svg",
     "summary": "Airflow workflows that collect YouTube video metadata, load it into staging and core tables, and test it before use.",
     "details": "Extraction, warehouse loading and Soda data-quality checks organised as connected Airflow DAGs, running in Docker.",
     "results": "Reproducible orchestration, with the checks running before anyone analyses the data.",
@@ -111,6 +231,26 @@
       "Soda"
     ],
     "code_url": "https://github.com/Aime2k2/My_Data_engneering_repo",
-    "report_url": ""
+    "report_url": "",
+    "document": ""
+  },
+  {
+    "title": "Seasonal agriculture survey dashboard",
+    "category": "Data engineering",
+    "context": "Personal project",
+    "year": "2025",
+    "featured": false,
+    "image": "assets/images/thumbs/dashboard.svg",
+    "summary": "An interactive Streamlit dashboard for Rwandan seasonal agricultural survey data.",
+    "details": "Cleaned and aggregated survey data, then built views for indicator tracking and trends across seasons.",
+    "results": "",
+    "tags": [
+      "Python",
+      "pandas",
+      "Streamlit"
+    ],
+    "code_url": "",
+    "report_url": "",
+    "document": ""
   }
 ]

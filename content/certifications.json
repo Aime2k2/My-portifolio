@@ -2,21 +2,31 @@
   {
     "name": "Computer Vision Lab (six projects in PyTorch)",
     "organization": "WorldQuant University",
-    "date": "2026"
+    "date": "2026",
+    "file": ""
   },
   {
     "name": "Data Engineering Project: SQL, Python, Airflow, Docker, CI/CD",
     "organization": "Udemy",
-    "date": "2026"
+    "date": "2026",
+    "file": ""
   },
   {
     "name": "Machine Learning, Data Science and AI Engineering with Python",
     "organization": "Udemy",
-    "date": "2026"
+    "date": "2026",
+    "file": ""
   },
   {
     "name": "Data Science and Machine Learning Fundamentals",
     "organization": "Corporate Finance Institute",
-    "date": "2024"
+    "date": "2024",
+    "file": ""
+  },
+  {
+    "name": "Fundamentals of Data Analysis in Excel",
+    "organization": "Corporate Finance Institute",
+    "date": "2024",
+    "file": ""
   }
 ]
