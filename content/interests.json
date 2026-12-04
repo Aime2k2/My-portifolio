@@ -1,6 +1,6 @@
 [
   {
-    "title": "Generative modelling",
+    "title": "Generative Ai modelling",
     "text": "Learning a probability distribution from data well enough to sample from it: autoregressive models and transformers, VAEs and GANs, normalizing flows, diffusion and flow matching. The parts I find most interesting are the ones that are still hard. How do you check that samples are faithful and not just plausible? How do you build known structure into a model? And what do these models offer when data is scarce or expensive to produce?"
   },
   {
