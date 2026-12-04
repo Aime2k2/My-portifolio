@@ -1,0 +1,118 @@
+# Pages CMS configuration: defines the editing forms at https://app.pagescms.org
+# Every form below edits one file in content/. Saving a form commits to GitHub,
+# and GitHub Pages republishes the site about a minute later.
+
+media:
+  input: assets/images
+  output: assets/images
+
+content:
+  - name: profile
+    label: Profile and bio
+    type: file
+    path: content/profile.json
+    fields:
+      - { name: name, label: Full name, type: string, required: true }
+      - { name: role, label: One-line role, type: string, description: "Shown under your name, e.g. Mathematical modelling · Generative models" }
+      - { name: intro, label: Short introduction, type: text, description: "One or two sentences at the top of the home page" }
+      - { name: status, label: Current status, type: string, description: "Small line under your photo. Leave empty to hide it." }
+      - { name: location, label: Location, type: string }
+      - { name: email, label: Email, type: string }
+      - { name: photo, label: Photo, type: image }
+      - { name: bio, label: About me, type: text, description: "Leave an empty line between paragraphs" }
+      - { name: languages, label: Languages, type: string }
+      - name: links
+        label: Links
+        type: object
+        fields:
+          - { name: github, label: GitHub URL, type: string }
+          - { name: linkedin, label: LinkedIn URL, type: string }
+          - { name: kaggle, label: Kaggle URL, type: string }
+          - { name: huggingface, label: Hugging Face URL, type: string }
+          - { name: cv_pdf, label: CV (PDF) link, type: string, description: "Upload the PDF to assets/cv/ and write e.g. assets/cv/Jean_Aime_Iraguha_CV.pdf. Leave empty to hide the button." }
+
+  - name: interests
+    label: Research interests
+    type: file
+    path: content/interests.json
+    list: true
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: text, label: Description, type: text }
+
+  - name: now
+    label: Currently
+    type: file
+    path: content/now.json
+    list: true
+    fields:
+      - { name: text, label: Item, type: text }
+
+  - name: projects
+    label: Projects
+    type: file
+    path: content/projects.json
+    list: true
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: category, label: Category, type: string, description: "Used for the filter buttons, e.g. Generative models, Simulation, Computer vision" }
+      - { name: context, label: Context, type: string, description: "e.g. MSc thesis, AIMS Rwanda / Course project / Personal project" }
+      - { name: year, label: Year, type: string }
+      - { name: featured, label: Show on home page, type: boolean }
+      - { name: image, label: Image, type: image }
+      - { name: summary, label: One-sentence summary, type: text }
+      - { name: details, label: What I did, type: text }
+      - { name: results, label: Results / what I learned, type: text }
+      - { name: tags, label: Tools and methods, type: string, list: true }
+      - { name: code_url, label: Code link, type: string }
+      - { name: report_url, label: Report or paper link, type: string }
+
+  - name: experience
+    label: Experience
+    type: file
+    path: content/experience.json
+    list: true
+    fields:
+      - { name: role, label: Role, type: string, required: true }
+      - { name: organization, label: Organisation, type: string }
+      - { name: place, label: Place, type: string }
+      - { name: period, label: Period, type: string }
+      - { name: points, label: What I did, type: text, list: true }
+
+  - name: education
+    label: Education
+    type: file
+    path: content/education.json
+    list: true
+    fields:
+      - { name: degree, label: Degree, type: string, required: true }
+      - { name: school, label: Institution, type: string }
+      - { name: period, label: Period, type: string }
+      - { name: detail, label: Details, type: text }
+
+  - name: skills
+    label: Skills
+    type: file
+    path: content/skills.json
+    list: true
+    fields:
+      - { name: group, label: Group, type: string }
+      - { name: items, label: Skills, type: string, list: true }
+
+  - name: certifications
+    label: Certifications
+    type: file
+    path: content/certifications.json
+    list: true
+    fields:
+      - { name: name, label: Name, type: string }
+      - { name: organization, label: Issued by, type: string }
+      - { name: date, label: Year, type: string }
+
+  - name: awards
+    label: Awards
+    type: file
+    path: content/awards.json
+    list: true
+    fields:
+      - { name: text, label: Award, type: string }

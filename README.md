@@ -1,78 +1,13 @@
-# Jean Aime Iraguha · Portfolio
+# Jean Aime Iraguha · personal website
 
 **Live site:** https://aime2k2.github.io/My-portifolio/
 
-Personal website of Jean Aime Iraguha: Erasmus Mundus MSc student in Mathematical Modelling (Université Côte d'Azur), AIMS Rwanda graduate, working on generative models, stochastic simulation and statistical learning.
+Personal website of Jean Aime Iraguha, a mathematician working on generative models, stochastic modelling and probabilistic computational methods.
 
-Plain HTML, CSS and JavaScript, with no build step; all content lives in `js/data.js`.
+- `index.html` is the home page: introduction, about, research interests, selected work and current activities. The hero runs a live Metropolis simulation of the 2D Ising model, with a temperature slider.
+- `projects.html` lists all projects, filterable by category.
+- `cv.html` is the CV, printable to PDF from the browser.
 
-## Structure
+All text lives in `content/*.json` and can be edited through forms in [Pages CMS](https://app.pagescms.org) (configured in `.pages.yml`) or directly on GitHub. See [docs/EDITING.md](docs/EDITING.md).
 
-```text
-index.html              # Home page
-about.html              # About page
-dashboard.html          # Statistics, skills, and status
-projects.html           # Project case studies and filters
-experience.html         # Work experience timeline
-credentials.html        # Education, certifications, achievements
-contact.html            # Contact page
-css/styles.css          # Website styling
-js/data.js              # Content backend for easy updates
-js/main.js              # Interactivity and rendering
-assets/images/          # Profile and project images
-assets/cv/              # Public CV file location
-docs/                   # Deployment and update guides
-```
-
-## Run locally
-
-```bash
-python -m http.server 8000
-```
-
-Open:
-
-```text
-http://localhost:8000
-```
-
-## Update content
-
-Edit:
-
-```text
-js/data.js
-```
-
-Then push:
-
-```bash
-git add .
-git commit -m "Update portfolio"
-git push
-```
-
-## Add your photo
-
-Save your picture as:
-
-```text
-assets/images/profile.jpg
-```
-
-Then update `js/data.js`:
-
-```js
-photo: "assets/images/profile.jpg"
-```
-
-## Deploy
-
-For the simplest GitHub Pages setup:
-
-- Repository settings → Pages
-- Source: Deploy from a branch
-- Branch: `main`
-- Folder: `/root`
-
-Your site will be available at your GitHub Pages URL.
+It is plain HTML, CSS and JavaScript with no build step. To preview locally, run `python -m http.server 8000` and open http://localhost:8000.

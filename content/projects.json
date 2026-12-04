@@ -1,0 +1,116 @@
+[
+  {
+    "title": "Monte Carlo study of the 2D Ising model",
+    "category": "Simulation",
+    "context": "Personal project",
+    "year": "2026",
+    "featured": true,
+    "image": "assets/images/project-ising.png",
+    "summary": "A Metropolis simulation of the Ising phase transition, validated against exact results before any physics is read off it.",
+    "details": "Two samplers: a single-spin Metropolis kernel and a vectorised checkerboard version. Both are checked against exact enumeration of all 65,536 states of a 4×4 lattice. Temperature scans for lattice sizes 8 to 64, with blocked-jackknife error bars and integrated autocorrelation times so that correlated samples don't make the errors look smaller than they are.",
+    "results": "Magnetisation and energy approach Onsager's exact solution as the lattice grows. The susceptibility peak scales with exponent γ/ν ≈ 1.78 (exact value 1.75), and autocorrelation times grow roughly like L², the critical slowing down you expect from local updates.",
+    "tags": [
+      "Python",
+      "NumPy",
+      "Monte Carlo",
+      "Statistical physics"
+    ],
+    "code_url": "https://github.com/Aime2k2/Montecarlo_simulation",
+    "report_url": ""
+  },
+  {
+    "title": "A small GPT, written from scratch",
+    "category": "Generative models",
+    "context": "Course project, Université Côte d'Azur",
+    "year": "2026",
+    "featured": true,
+    "image": "assets/images/project-gpt.svg",
+    "summary": "Every component of a modern decoder-only language model, implemented in PyTorch through Samuel Vaiter's test-driven easygpt course.",
+    "details": "Character tokenizer and a bigram baseline, causal multi-head attention, rotary position embeddings, pre-norm blocks with RMSNorm and SwiGLU, AdamW with a learning-rate schedule, the training loop, nucleus sampling and a byte-level BPE tokenizer. The course provides the skeleton and the tests; the implementations are mine.",
+    "results": "Counting pair frequencies incrementally made BPE training about 14 times faster than recounting from scratch (1.97 s against 27.18 s on a million characters). Parameter counts were derived by hand and checked against the model.",
+    "tags": [
+      "PyTorch",
+      "Transformers",
+      "RoPE",
+      "BPE",
+      "pytest"
+    ],
+    "code_url": "https://github.com/Aime2k2/easygpt",
+    "report_url": ""
+  },
+  {
+    "title": "Generative models for a nonlinear time series",
+    "category": "Generative models",
+    "context": "MSc thesis, AIMS Rwanda",
+    "year": "2025",
+    "featured": true,
+    "image": "assets/images/project-ai.svg",
+    "summary": "GANs and VAEs against ARIMA and LSTM on thirteen years of daily Bitcoin prices.",
+    "details": "A GAN with a GRU generator and a 1D-CNN discriminator, tuned with Bayesian optimisation, and an LSTM-based VAE, both trained on 30-day normalised windows and compared with ARIMA(5,1,0) and an LSTM on 2012–2025 data. Supervised by Prof. Abebe Geletu.",
+    "results": "ARIMA gave the best forecasts (MAPE 2.59%, against 4.31% for the LSTM, 9.79% for the GAN and 15.71% for the VAE). Point-error metrics turned out to be the wrong yardstick for the generative models: they say nothing about whether the generated sequences have the right distribution or dynamics.",
+    "tags": [
+      "Python",
+      "GAN",
+      "VAE",
+      "LSTM",
+      "ARIMA"
+    ],
+    "code_url": "",
+    "report_url": ""
+  },
+  {
+    "title": "Simplicial complexes and topological invariants",
+    "category": "Data analysis",
+    "context": "Coursework, AIMS Rwanda",
+    "year": "2025",
+    "featured": false,
+    "image": "assets/images/project-topology.svg",
+    "summary": "Triangulating shapes with GUDHI and testing which topological invariants tell them apart.",
+    "details": "Simplicial complexes built with GUDHI simplex trees; connected components and Euler characteristics computed for letter-shaped spaces; homotopy-equivalent shapes compared; a first look at persistent homology.",
+    "results": "A working grounding in topological data analysis, which studies the shape of data rather than its coordinates.",
+    "tags": [
+      "Python",
+      "GUDHI",
+      "Topology"
+    ],
+    "code_url": "https://github.com/Aime2k2/Projects",
+    "report_url": ""
+  },
+  {
+    "title": "Road-user detection in traffic video",
+    "category": "Computer vision",
+    "context": "Applied project",
+    "year": "",
+    "featured": false,
+    "image": "assets/images/project-traffic.svg",
+    "summary": "Istanbul traffic footage turned into labelled training data for a fine-tuned YOLOv8 detector.",
+    "details": "Frame extraction, conversion of annotations to YOLO format with normalised bounding boxes, train/validation split and fine-tuning, for cars, buses, motorcycles, bicycles and pedestrians. Related work in WorldQuant University's Computer Vision Lab covered transfer learning, face recognition, GAN image generation and Stable Diffusion.",
+    "results": "A complete pipeline from raw video to a working detector.",
+    "tags": [
+      "PyTorch",
+      "YOLOv8",
+      "OpenCV"
+    ],
+    "code_url": "",
+    "report_url": ""
+  },
+  {
+    "title": "Data pipeline with quality checks",
+    "category": "Data engineering",
+    "context": "Personal project",
+    "year": "2026",
+    "featured": false,
+    "image": "assets/images/project-engineering.svg",
+    "summary": "Airflow workflows that collect YouTube video metadata, load it into staging and core tables, and test it before use.",
+    "details": "Extraction, warehouse loading and Soda data-quality checks organised as connected Airflow DAGs, running in Docker.",
+    "results": "Reproducible orchestration, with the checks running before anyone analyses the data.",
+    "tags": [
+      "Airflow",
+      "SQL",
+      "Docker",
+      "Soda"
+    ],
+    "code_url": "https://github.com/Aime2k2/My_Data_engneering_repo",
+    "report_url": ""
+  }
+]

@@ -15,6 +15,4 @@
   <text x="928" y="229" fill="#F8FAFC" font-family="Inter, Arial" font-size="36" font-weight="900">Airflow</text>
   <text x="345" y="504" fill="#F8FAFC" font-family="Inter, Arial" font-size="36" font-weight="900">Docker</text>
   <text x="741" y="504" fill="#F8FAFC" font-family="Inter, Arial" font-size="36" font-weight="900">CI/CD</text>
-  <text x="80" y="80" fill="#F8FAFC" font-family="Inter, Arial" font-size="48" font-weight="900">Data Engineering Pipeline</text>
-  <text x="80" y="126" fill="#94A3B8" font-family="Inter, Arial" font-size="24" font-weight="600">Production-oriented analytics workflow</text>
-</svg>
+    </svg>

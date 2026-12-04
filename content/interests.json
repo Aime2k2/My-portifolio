@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Generative modelling",
+    "text": "Learning a probability distribution from data well enough to sample from it: autoregressive models and transformers, VAEs and GANs, normalizing flows, diffusion and flow matching. The parts I find most interesting are the ones that are still hard. How do you check that samples are faithful and not just plausible? How do you build known structure into a model? And what do these models offer when data is scarce or expensive to produce?"
+  },
+  {
+    "title": "Stochastic modelling",
+    "text": "Describing systems whose behaviour is random at heart, with Markov processes, stochastic differential equations, interacting particle systems and kinetic models. They give a way to talk about dynamics and noise together, which is often more honest than a deterministic fit. They are also the mathematics underneath diffusion models, which is where this interest meets the first one."
+  },
+  {
+    "title": "Probabilistic computational methods",
+    "text": "Monte Carlo and Markov chain Monte Carlo, importance sampling, simulation-based inference and uncertainty quantification. These are the tools that turn a probabilistic model into numbers, and they decide whether the error bars at the end actually mean something. I like problems where the sampler has to be checked as carefully as the model."
+  }
+]

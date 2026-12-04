@@ -1,0 +1,44 @@
+[
+  {
+    "group": "Mathematics",
+    "items": [
+      "Probability and stochastic processes",
+      "Stochastic calculus",
+      "Numerical analysis",
+      "Optimisation",
+      "Measure theory",
+      "ODEs and PDEs"
+    ]
+  },
+  {
+    "group": "Machine learning",
+    "items": [
+      "PyTorch",
+      "Transformers",
+      "GANs and VAEs",
+      "Normalizing flows and diffusion (coursework)",
+      "Statistical learning",
+      "Computer vision (YOLOv8)"
+    ]
+  },
+  {
+    "group": "Computation",
+    "items": [
+      "Python (NumPy, SciPy, pandas)",
+      "R",
+      "Monte Carlo simulation",
+      "Parallel computing",
+      "Git and testing"
+    ]
+  },
+  {
+    "group": "Data",
+    "items": [
+      "SQL",
+      "Data-quality monitoring",
+      "Airflow",
+      "Docker",
+      "Power BI"
+    ]
+  }
+]
