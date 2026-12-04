@@ -1,6 +1,10 @@
-# Jean Aime Iraguha — Data Scientist & AI Engineer Portfolio
+# Jean Aime Iraguha · Portfolio
 
-Professional multi-page portfolio website for Jean Aime Iraguha.
+**Live site:** https://aime2k2.github.io/My-portifolio/
+
+Personal website of Jean Aime Iraguha: Erasmus Mundus MSc student in Mathematical Modelling (Université Côte d'Azur), AIMS Rwanda graduate, working on generative models, stochastic simulation and statistical learning.
+
+Plain HTML, CSS and JavaScript, with no build step; all content lives in `js/data.js`.
 
 ## Structure
 

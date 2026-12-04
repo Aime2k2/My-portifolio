@@ -8,13 +8,13 @@
 window.PORTFOLIO_DATA = {
 profile: {
     name: "Jean Aime Iraguha",
-    title: "Data Scientist | Machine Learning & Mathematical Modelling",
-    headline: "Statistical Learning, Machine Learning & Mathematical Modelling",
-    tagline: "I work at the intersection of mathematical models and messy, real-world data.",
+    title: "Mathematical Modeller | Generative Models · Stochastic Modelling · Statistical Learning",
+    headline: "Generative models, stochastic modelling & statistical learning",
+    tagline: "I build generative and stochastic models, and then check what they actually get right.",
     location: "Nice, France",
     email: "jeanaime.iraguha@aims.ac.rw",
     photo: "assets/images/profile.jpg",
-    availability: "Open to data science, ML & research collaborations",
+    availability: "Open to PhD positions (2027) & research collaborations",
     links: {
       linkedin: "https://www.linkedin.com/in/jean-aime-iraguha-08584a33a",
       github: "https://github.com/Aime2k2",
@@ -25,63 +25,99 @@ profile: {
   },
 
 values: [
-    { icon: "📐", title: "Statistical Learning", text: "I compare forecasting approaches and check what the results actually support—most recently ARIMA, LSTM and generative models in my AIMS thesis." },
-    { icon: "🧮", title: "Mathematical Modelling", text: "My Erasmus Mundus studies build on probability and numerical methods to understand changing systems and uncertainty." },
-    { icon: "👁️", title: "Computer Vision", text: "I prepared Istanbul traffic-video frames and annotations, then fine-tuned YOLOv8 to identify road users." },
-    { icon: "🔧", title: "Data Engineering", text: "I use Python and SQL to prepare data, check quality and build reproducible analysis workflows; a public Airflow project shows the orchestration side." },
-    { icon: "📊", title: "Analytics & Dashboards", text: "At One Acre Fund, I cleaned agricultural survey records and helped build dashboards to follow seasonal indicators." },
-    { icon: "🔬", title: "Research Mindset", text: "My Bitcoin thesis taught me that a more complex model is not automatically the better forecaster." }
+    { icon: "🧬", title: "Generative Models", text: "I trained a GRU-GAN and an LSTM-VAE for my AIMS thesis and implemented a modern GPT from scratch (RoPE, SwiGLU, byte-level BPE). This year's Generative AI course adds normalizing flows and diffusion models." },
+    { icon: "🎲", title: "Stochastic Simulation", text: "I wrote a Metropolis Monte Carlo study of the 2D Ising model and validated it against exact enumeration, then measured finite-size scaling and critical slowing down." },
+    { icon: "📐", title: "Statistical Learning", text: "Forecasting and classification work in Python and R, from ARIMA–LSTM–GAN comparisons to classification trees, LDA/QDA and cross-validated model selection." },
+    { icon: "🧮", title: "Mathematical Modelling", text: "Erasmus Mundus training in kinetic theory, CFD, control theory and parallel computing (L'Aquila), now stochastic calculus and probabilistic computational methods (Nice)." },
+    { icon: "👁️", title: "Computer Vision", text: "I fine-tuned YOLOv8 on Istanbul traffic video and completed WorldQuant University's Computer Vision Lab: transfer learning, face recognition, GAN image generation and Stable Diffusion." },
+    { icon: "🔬", title: "Honest Evaluation", text: "My Bitcoin thesis taught me two things: a more complex model is not automatically the better forecaster, and point errors alone cannot tell you whether a generative model has learned the system." }
   ],
 
 stats: [
-    { icon: "🎓", value: 3, suffix: "", label: "Degree programmes, including an Erasmus Mundus MSc in progress" },
-    { icon: "💼", value: 4, suffix: "", label: "Roles across data, monitoring, analytics and finance" },
-    { icon: "🚀", value: 6, suffix: "", label: "Selected research and applied projects" },
-    { icon: "🏅", value: 83, suffix: "%", label: "AIMS Rwanda MSc result, with honours" }
+    { icon: "🎓", value: 3, suffix: "", label: "Degree programmes across Rwanda, Italy and France" },
+    { icon: "🏅", value: 3, suffix: "", label: "Distinctions at AIMS Rwanda, incl. Numerical Analysis and Data-Driven Optimisation" },
+    { icon: "🚀", value: 8, suffix: "", label: "Research, coursework and applied projects" },
+    { icon: "💼", value: 4, suffix: "", label: "Professional roles in data, monitoring and finance" }
   ],
 
 skills: [
-    { name: "Python · NumPy · pandas" },
-    { name: "SQL · Data Quality" },
-    { name: "Statistics · Time Series" },
-    { name: "Machine Learning · Deep Learning" },
-    { name: "GANs · VAEs · LSTM" },
+    { name: "Python · NumPy · SciPy · pandas" },
+    { name: "PyTorch · Transformers" },
+    { name: "GANs · VAEs · Normalizing Flows · Diffusion" },
+    { name: "Monte Carlo · Stochastic Simulation" },
+    { name: "Probability · Stochastic Calculus" },
+    { name: "Statistics · Time Series · R" },
+    { name: "Numerical Analysis · Optimisation" },
     { name: "Computer Vision · YOLOv8" },
-    { name: "R · Statistical Computing" },
-    { name: "Power BI · Data Visualisation" },
-    { name: "Airflow · Docker · ETL" },
-    { name: "Numerical Analysis · Optimization" }
+    { name: "SQL · Data Quality · Airflow · Docker" },
+    { name: "Git · Testing · Reproducible Research" }
   ],
 
 status: [
     {
       title: "Erasmus Mundus MSc · 2026–27",
-      text: "Second-year track in Stochastic Modelling and Statistical Learning at Université Côte d'Azur, Nice; first year completed at the University of L'Aquila."
+      text: "Second year in Nice, specialising in Statistical Learning and Stochastic Modelling: Introduction to Generative AI, Stochastic Calculus, Probabilistic Computational Methods, Geometric Statistics, Fundamentals of ML, and Statistical Learning on Graphs."
     },
     {
-      title: "Current research interests",
-      text: "Reliable prediction under uncertainty, nonlinear time series and statistical learning; I am also exploring how computer vision could inform transport modelling."
+      title: "Research interests",
+      text: "Generative models for scientific systems whose outputs can be trusted: calibrated uncertainty, faithful distributions and dynamics, and physical structure. Monte Carlo methods as both a source of training data and a benchmark."
     },
     {
-      title: "Professional interests",
-      text: "Roles where I can investigate the data, test a model carefully and communicate what its predictions can—and cannot—tell us."
+      title: "Looking ahead",
+      text: "I am preparing for doctoral research at the intersection of mathematical modelling, statistical learning and scientific computing, starting in 2027."
     }
   ],
 
-projectFilters: ["All", "Research", "Computer Vision", "Data Engineering", "Analytics", "Dashboards"],
+projectFilters: ["All", "Generative AI", "Research", "Computer Vision", "Data Engineering", "Analytics"],
 
 projects: [
     {
-      title: "Nonlinear Bitcoin Time-Series Modelling",
+      title: "2D Ising Model: Validated Monte Carlo Study",
       category: "Research",
+      kind: "Stochastic simulation",
+      image: "assets/images/project-ising.png",
+      summary: "Metropolis Monte Carlo study of the 2D Ising phase transition, checked against exact results before any physics is claimed.",
+      problem: "Monte Carlo results are only meaningful if the sampler is correct and the error bars account for correlated samples, especially near the critical point.",
+      solution: "Implemented single-spin and vectorised checkerboard Metropolis samplers; validated both against exact enumeration of all 2^16 states of a 4×4 lattice; ran temperature scans for L = 8–64 with blocked-jackknife errors and integrated autocorrelation times.",
+      impact: "Magnetisation and energy converge to Onsager's exact solution as L grows; finite-size scaling gives γ/ν = 1.78 (exact 1.75); autocorrelation times grow roughly as L², the critical slowing down of local updates.",
+      tech: ["Python", "NumPy", "Monte Carlo", "Statistical Physics", "Finite-size scaling"],
+      links: { github: "https://github.com/Aime2k2/Montecarlo_simulation", demo: "#", report: "#" }
+    },
+    {
+      title: "A Modern GPT, Built from Scratch",
+      category: "Generative AI",
+      kind: "Course implementation",
+      image: "assets/images/project-gpt.svg",
+      summary: "Implemented every component of a small modern language model in PyTorch, following Samuel Vaiter's test-driven easygpt course.",
+      problem: "Using a language model is easy; understanding one means building the tokenizer, attention, positional encoding, optimiser and sampler yourself, and passing tests at each step.",
+      solution: "Wrote a character tokenizer and bigram baseline, causal multi-head attention, rotary embeddings, pre-norm blocks with RMSNorm and SwiGLU, AdamW with a learning-rate schedule, the training loop, top-p sampling, and a byte-level BPE tokenizer.",
+      impact: "Incremental pair counting made BPE training about 14× faster than naive recounting (1.97 s vs 27.18 s on 1M characters); parameter counts derived analytically and checked against the model.",
+      tech: ["Python", "PyTorch", "Transformers", "RoPE", "BPE", "pytest"],
+      links: { github: "https://github.com/Aime2k2/easygpt", demo: "#", report: "#" }
+    },
+    {
+      title: "Generative Models for Nonlinear Time Series",
+      category: "Generative AI",
       kind: "AIMS Master's thesis",
       image: "assets/images/project-ai.svg",
-      summary: "For my AIMS thesis, I analysed daily Bitcoin prices from 2012 to 2025 and compared classical forecasts with deep generative models.",
-      problem: "I wanted to know whether models able to generate plausible price sequences would also make more accurate point forecasts.",
-      solution: "Trained GRU-GAN and LSTM-VAE models and benchmarked them against ARIMA and LSTM on Bitcoin time-series data.",
-      impact: "ARIMA gave the best point forecasts in my comparison (2.59% MAPE). Generative models reflected distributional patterns but were sensitive to overfitting and market shifts.",
+      summary: "For my AIMS thesis, I compared GAN and VAE generative models with ARIMA and LSTM on daily Bitcoin prices from 2012 to 2025.",
+      problem: "Can models that generate plausible sequences of a nonlinear, non-stationary system also forecast it well?",
+      solution: "Trained a GRU-generator / 1D-CNN-discriminator GAN (tuned by Bayesian optimisation) and an LSTM-based VAE, and benchmarked them against ARIMA(5,1,0) and LSTM on 30-day normalised windows.",
+      impact: "ARIMA forecast best (MAPE 2.59%, vs 4.31% LSTM, 9.79% GAN, 15.71% VAE). The lesson I took forward: point-error metrics cannot show whether a generator has learned a system's distribution and dynamics, and that needs its own evaluation.",
       tech: ["Python", "ARIMA", "LSTM", "GAN", "VAE", "Time Series"],
       links: { github: "#", demo: "#", report: "#" }
+    },
+    {
+      title: "Simplicial Complexes & Topological Invariants",
+      category: "Research",
+      kind: "AIMS coursework",
+      image: "assets/images/project-topology.svg",
+      summary: "Built triangulations of shapes with GUDHI and tested which topological invariants distinguish them.",
+      problem: "Shape can carry information that coordinates hide: when do two objects share the same topology?",
+      solution: "Constructed simplicial complexes with GUDHI simplex trees, computed connected components and Euler characteristics, compared homotopy-equivalent shapes, and introduced persistent homology.",
+      impact: "A working foundation in topological data analysis, the study of the structure of data itself.",
+      tech: ["Python", "GUDHI", "Topology", "Persistent Homology"],
+      links: { github: "https://github.com/Aime2k2/Projects", demo: "#", report: "#" }
     },
     {
       title: "Traffic-Video Object Detection",
@@ -121,7 +157,7 @@ projects: [
     },
     {
       title: "Agricultural Monitoring Dashboards",
-      category: "Dashboards",
+      category: "Analytics",
       kind: "Professional experience",
       image: "assets/images/project-dashboard.svg",
       summary: "Prepared agricultural survey data and dashboard views for seasonal monitoring at One Acre Fund.",
@@ -130,18 +166,6 @@ projects: [
       impact: "Helped teams work from more consistent survey datasets and inspect seasonal patterns without repeating manual preparation.",
       tech: ["Power BI", "Python", "Data Cleaning", "M&E"],
       links: { github: "#", demo: "#", report: "#" }
-    },
-    {
-      title: "2D Ising Model with Monte Carlo Simulation",
-      category: "Research",
-      kind: "Public numerical project",
-      image: "assets/images/project-simulation.svg",
-      summary: "Metropolis Monte Carlo simulation of a two-dimensional square-lattice Ising model.",
-      problem: "Studying collective behaviour in a spin lattice requires repeated stochastic updates and observable tracking.",
-      solution: "Implemented periodic boundaries, Metropolis updates, and energy and magnetisation measurements in Python.",
-      impact: "Public numerical code demonstrates stochastic simulation and reproducible scientific computing.",
-      tech: ["Python", "NumPy", "Numba", "Monte Carlo", "Statistical Physics"],
-      links: { github: "https://github.com/Aime2k2/Montecarlo_simulation", demo: "#", report: "#" }
     }
   ],
 
@@ -190,32 +214,32 @@ education: [
       degree: "Erasmus Mundus Joint MSc in Mathematical Modelling (InterMaths / MathMods)",
       school: "University of L'Aquila, Italy · Université Côte d'Azur, France",
       period: "2025 — 2027 · In progress",
-      detail: "Year 1 in L'Aquila (2025–26); Year 2 in Nice (2026–27), specialising in Stochastic Modelling and Statistical Learning."
+      detail: "Year 1 in L'Aquila: control theory (29/30), numerical linear algebra (29/30), parallel computing lab, computational fluid dynamics, kinetic theory and stochastic simulation. Year 2 in Nice: Statistical Learning and Stochastic Modelling, including generative AI, stochastic calculus and probabilistic computational methods."
     },
     {
       degree: "MSc in Mathematical Sciences — Data Science",
       school: "African Institute for Mathematical Sciences (AIMS), Rwanda",
       period: "Sep 2024 — Jun 2025",
-      detail: "Graduated with honours (83%). Studied machine learning, data-driven optimisation, numerical analysis and scientific computing."
+      detail: "Overall Very Good Pass, with Distinctions in Numerical Analysis, Data-Driven Optimisation and Actuarial Mathematics. Also statistical ML, neural networks, stochastic processes and topological data analysis. Thesis: Generative AI for Modeling and Analysis of Nonlinear Dynamical Systems."
     },
     {
       degree: "BSc in Mathematics and Statistics",
       school: "University of Rwanda — College of Science and Technology",
       period: "Jan 2021 — Jun 2024",
-      detail: "Graduated with honours (82%). Foundations in probability, statistics, numerical methods and mathematical analysis."
+      detail: "Second Class Honours, Upper Division (81.97%). Strongest results in ordinary differential equations (95), measure theory (94), inferential statistics (93) and probability (89.8)."
     }
   ],
 
 certifications: [
-    { name: "Data Science and Machine Learning Fundamentals", organization: "Corporate Finance Institute", date: "Aug 2024" },
-    { name: "Fundamentals of Data Analysis in Excel", organization: "Corporate Finance Institute", date: "Aug 2024" },
+    { name: "Computer Vision Lab: six PyTorch projects incl. GANs and Stable Diffusion", organization: "WorldQuant University", date: "Oct 2026" },
+    { name: "Data Engineering Project: SQL, Python, Airflow, Docker, CI/CD", organization: "Udemy", date: "Feb 2026" },
     { name: "Machine Learning, Data Science & AI Engineering with Python", organization: "Udemy", date: "Jan 2026" },
-    { name: "Data Engineering Project: SQL, Python, Airflow, Docker, CI/CD", organization: "Udemy", date: "Feb 2026" }
+    { name: "Data Science and Machine Learning Fundamentals", organization: "Corporate Finance Institute", date: "Aug 2024" }
   ],
 
   achievements: [
-    "AIMS Rwanda — Award of Integrity (student vote)",
-    "University of Rwanda — Principal Roll of Honour",
-    "Honours graduate — AIMS Rwanda (83%) and University of Rwanda (82%)"
+    "Admitted to the Erasmus Mundus Joint Master's in Mathematical Modelling (InterMaths / MathMods)",
+    "AIMS Rwanda: Award of Integrity (student vote)",
+    "University of Rwanda: Principal Roll of Honour"
   ]
 };
